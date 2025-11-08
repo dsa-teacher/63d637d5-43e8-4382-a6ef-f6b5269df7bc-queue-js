@@ -1,0 +1,12 @@
+{
+  "name": "dsa-challenge",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.js"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  }
+}
+

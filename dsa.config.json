@@ -1,0 +1,9 @@
+{
+  "moduleId": "queue",
+  "language": "JavaScript",
+  "testCommand": "node tests/run.js",
+  "reportFile": ".dsa-report.json",
+  "projectId": "TBD",
+  "projectToken": "TBD"
+}
+

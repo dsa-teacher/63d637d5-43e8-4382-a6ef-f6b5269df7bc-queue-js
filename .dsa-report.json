@@ -1,0 +1,32 @@
+{
+  "moduleId": "queue",
+  "summary": "0/5 tests passed",
+  "pass": false,
+  "cases": [
+    {
+      "subchallengeId": "create-class",
+      "passed": false,
+      "message": "⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  tests/01-create-class.test.js > Queue - Create Class > should create a new queue instance\nTypeError: Queue is not a constructor\n ❯ tests/01-create-class.test.js:6:19\n      4| describe('Queue - Create Class', () => {\n      5|   it('should create a new queue instance', () => {\n      6|     const queue = new Queue();\n       |                   ^\n      7|     expect(queue).toBeDefined();\n      8|     expect(queue.size()).toBe(0);\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+    },
+    {
+      "subchallengeId": "enqueue",
+      "passed": false,
+      "message": "⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  tests/02-enqueue.test.js > Queue - Enqueue > should add elements to the queue\nTypeError: Queue is not a constructor\n ❯ tests/02-enqueue.test.js:6:19\n      4| describe('Queue - Enqueue', () => {\n      5|   it('should add elements to the queue', () => {\n      6|     const queue = new Queue();\n       |                   ^\n      7|     queue.enqueue(10);\n      8|     expect(queue.size()).toBe(1);\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+    },
+    {
+      "subchallengeId": "dequeue",
+      "passed": false,
+      "message": "⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  tests/03-dequeue.test.js > Queue - Dequeue > should remove and return the front element\nTypeError: Queue is not a constructor\n ❯ tests/03-dequeue.test.js:6:19\n      4| describe('Queue - Dequeue', () => {\n      5|   it('should remove and return the front element', () => {\n      6|     const queue = new Queue();\n       |                   ^\n      7|     queue.enqueue(10);\n      8|     queue.enqueue(20);\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯\n\n FAIL  tests/03-dequeue.test.js > Queue - Dequeue > should return undefined for empty queue\nTypeError: Queue is not a constructor\n ❯ tests/03-dequeue.test.js:16:19\n     14| \n     15|   it('should return undefined for empty queue', () => {\n     16|     const queue = new Queue();\n       |                   ^\n     17|     expect(queue.dequeue()).toBeUndefined();\n     18|   });\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯"
+    },
+    {
+      "subchallengeId": "front",
+      "passed": false,
+      "message": "⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  tests/04-front.test.js > Queue - Front > should return front element without removing it\nTypeError: Queue is not a constructor\n ❯ tests/04-front.test.js:6:19\n      4| describe('Queue - Front', () => {\n      5|   it('should return front element without removing it', () => {\n      6|     const queue = new Queue();\n       |                   ^\n      7|     queue.enqueue(10);\n      8|     queue.enqueue(20);\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯\n\n FAIL  tests/04-front.test.js > Queue - Front > should return undefined for empty queue\nTypeError: Queue is not a constructor\n ❯ tests/04-front.test.js:14:19\n     12| \n     13|   it('should return undefined for empty queue', () => {\n     14|     const queue = new Queue();\n       |                   ^\n     15|     expect(queue.front()).toBeUndefined();\n     16|   });\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯"
+    },
+    {
+      "subchallengeId": "size",
+      "passed": false,
+      "message": "⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  tests/05-size.test.js > Queue - Size > should return the number of elements\nTypeError: Queue is not a constructor\n ❯ tests/05-size.test.js:6:19\n      4| describe('Queue - Size', () => {\n      5|   it('should return the number of elements', () => {\n      6|     const queue = new Queue();\n       |                   ^\n      7|     expect(queue.size()).toBe(0);\n      8|     queue.enqueue(10);\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+    }
+  ]
+}
