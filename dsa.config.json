@@ -1,9 +1,10 @@
 {
+  "projectId": "45058ef8-022b-40b4-9e6a-f4922ee2657c",
+  "projectToken": "80f88a55-5b92-4355-afdb-2fd357130d2cc5d495f076c746b28548a74f22bac4a2",
   "moduleId": "queue",
   "language": "JavaScript",
-  "testCommand": "node tests/run.js",
+  "apiUrl": "https://mwlhxwbkuumjxpnvldli.supabase.co/functions/v1",
+  "testCommand": "npm test",
   "reportFile": ".dsa-report.json",
-  "projectId": "TBD",
-  "projectToken": "TBD"
+  "currentChallengeIndex": 0
 }
-
